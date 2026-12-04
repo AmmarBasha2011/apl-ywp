@@ -1,0 +1,21 @@
+{
+  "name": "ywp",
+  "package": "YWP",
+  "version": "15.2",
+  "title": "مكتبة YWP — أدوات بايثون للمبتدئين بأسماء عربية للغة APL",
+  "description": "مكتبة YWP (Your Wanted Products) معرّبة: ملفات، تشفير، صوت، فيديو، ترجمة، خادم ويب.",
+  "entry": "ywp_funcs.py",
+  "license": "MIT",
+  "python": ">=3.9",
+  "requires": [
+    "requests"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "ywp",
+    "tools"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-ywp"
+}

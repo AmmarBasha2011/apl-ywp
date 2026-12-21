@@ -1,0 +1,98 @@
+# الثغرات المقبولة في فحص apl-ywp: سطر لكل واحدة — المعرّف، الحزمة والنسخة،
+# الإصلاح المتاح، السبب، وتاريخ القبول.
+#
+# ليه فيه قايمة مقبولة أصلًا: apl-ywp بيعلن اعتماد على YWP، وYWP 15.2 نفسه
+# مثبّت نسخ قديمة (nltk==3.8.1، requests==2.31.0، setuptools==68.1.2 …)، فالنسخ
+# اللي بتتفحص مش بتتغيّر من الريبو ده. محاولة تثبيت نسخة أحدث هنا بتفشل بتعارض
+# حقيقي: "Cannot install nltk==3.8.1 and nltk>=3.10.4".
+#
+# القاعدة: أي تنبيه جديد مش في القايمة بيفشل الفحص، فالحمرة معناها حاجة جديدة.
+# ولما YWP يتنشر بإصدار بيحدّث تثبيتاته، السطور اللي بقت متصلّحة بتتشال من هنا.
+#
+# مراجعة القايمة: 2027-03-31.
+CVE-2026-126296	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-126297	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-126298	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-126299	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-126300	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-126301	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-126303	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-128134	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-128139	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-128140	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129221	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129222	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129223	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129224	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129225	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129226	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129227	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129228	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129230	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129231	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129232	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-129234	nltk 3.8.1	fixed-in 3.10.4	fix-needs-a-YWP-release	accepted 2026-12-21
+CVE-2026-24049	wheel 0.43.0	fixed-in 0.46.2	fix-needs-a-YWP-release	accepted 2026-12-21
+GHSA-xmj3-9gf7-h52w	setuptools 68.1.2	fixed-in 84.1.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2022-183	httpx 0.13.3	fixed-in 0.20.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2024-167	nltk 3.8.1	fixed-in 3.9	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2024-60	idna 2.10	fixed-in 3.7	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2024-71	flask-cors 4.0.1	fixed-in 4.0.2	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2025-49	setuptools 68.1.2	fixed-in 78.1.1	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1383	flask-cors 4.0.1	fixed-in 6.0.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1384	flask-cors 4.0.1	fixed-in 6.0.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1385	flask-cors 4.0.1	fixed-in 6.0.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1435	h2 3.2.0	fixed-in 4.3.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1805	protobuf 4.25.9	fixed-in 5.29.6,6.33.5	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1872	requests 2.31.0	fixed-in 2.32.4	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1873	requests 2.31.0	fixed-in 2.32.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-1918	setuptools 68.1.2	fixed-in 70.0.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-2085	nltk 3.8.1	fixed-in 3.9.4	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-215	idna 2.10	fixed-in 3.15	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-2151	flask 3.0.3	fixed-in 3.1.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-2235	nltk 3.8.1	fixed-in 3.9.4	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-2236	nltk 3.8.1	fixed-in 3.9.4	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-2237	nltk 3.8.1	fixed-in 3.9.4	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-2275	requests 2.31.0	fixed-in 2.33.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3447	setuptools 68.1.2	fixed-in 83.0.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-348	h11 0.9.0	fixed-in 0.16.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3582	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3583	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3584	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3628	h2 3.2.0	fixed-in 4.4.1	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3657	nltk 3.8.1	fixed-in 3.9.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3722	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3723	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3724	nltk 3.8.1	fixed-in 3.9.4	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3728	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3729	nltk 3.8.1	fixed-in 3.9.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3730	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3731	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3732	nltk 3.8.1	fixed-in 3.9.4	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3733	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3734	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3735	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3736	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3737	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3738	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3739	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3740	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3741	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3748	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3749	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3750	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3751	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3752	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3868	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3869	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3870	nltk 3.8.1	fixed-in 3.10.1	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3871	nltk 3.8.1	fixed-in 3.10.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3954	nltk 3.8.1	fixed-in 3.10.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-3955	nltk 3.8.1	fixed-in no-fixed-version	no-fixed-version-published	accepted 2026-12-21
+PYSEC-2026-4053	hpack 3.0.0	fixed-in 4.2.0	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-4318	nltk 3.8.1	fixed-in no-fixed-version	no-fixed-version-published	accepted 2026-12-21
+PYSEC-2026-597	nltk 3.8.1	fixed-in no-fixed-version	no-fixed-version-published	accepted 2026-12-21
+PYSEC-2026-96	nltk 3.8.1	fixed-in 3.9.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-97	nltk 3.8.1	fixed-in 3.9.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-98	nltk 3.8.1	fixed-in 3.9.3	fix-needs-a-YWP-release	accepted 2026-12-21
+PYSEC-2026-99	nltk 3.8.1	fixed-in 3.9.3	fix-needs-a-YWP-release	accepted 2026-12-21

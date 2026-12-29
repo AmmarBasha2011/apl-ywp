@@ -1,3 +1,5 @@
+Last updated: 2026-12-04
+
 # مكتبة YWP للغة APL
 
 نسخة معرّبة من [YWP (Your Wanted Products)](https://pypi.org/project/YWP/) على PyPI (الإصدار 15.2، رخصة MIT، عمار الخطيب). كل الأسماء الإنجليزية الأصلية شغالة زي ما هي، والعربي إضافة جنبها.
